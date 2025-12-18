@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Ajouter cours</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <img src="logo.png" alt="StudyMate Logo" class="logo">
+  <h1>StudyMate</h1>
+  <p>Assistant éducatif intelligent</p>
+</header>
+
+
+<nav>
+  <a href="index.html">Dashboard</a>
+  <a href="library.html">Mes cours</a>
+</nav>
+
+<div class="container">
+  <input id="courseName" type="text" placeholder="Nom du cours">
+  <input id="courseImage" type="file" accept="image/*">
+  <textarea id="courseNotes" placeholder="Notes du cours"></textarea>
+
+  <button onclick="generateAndSave()">Générer résumé IA</button>
+
+  <div id="result" class="card"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
